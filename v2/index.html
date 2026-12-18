@@ -251,6 +251,21 @@ section{padding:110px 0}
 .tm .card h3{color:var(--blue);font-weight:700;font-size:18px;letter-spacing:.08em;text-transform:uppercase}
 .tm .card .r{font-size:16px;color:#8a8a8a;margin:10px 0 18px}
 @media(min-width:760px){.tm .cards{grid-template-columns:1fr 1fr 1fr}}
+
+.kt{padding:0;background:var(--ink2)}
+.kt4{display:grid}
+.kt4>div{padding:48px 28px 44px;position:relative;min-height:240px;display:flex;flex-direction:column;justify-content:flex-end}
+.kt4 .k0{background:var(--ink2);color:#9a9a9a}
+.kt4 .k0 p{margin-top:20px;font-size:17px;color:#9a9a9a}
+.kt4 .k1{background:#E4DFD2}.kt4 .k2{background:#D4CCBC}.kt4 .k3{background:#CABA9C}
+.kt4 h3{font-weight:800;font-size:clamp(24px,5vw,30px);text-transform:uppercase;margin-bottom:12px;letter-spacing:.01em}
+.kt4 h3 small{font-weight:200;font-size:inherit;letter-spacing:.02em}
+.kt4 p{color:#3d3d3d;font-size:17px}
+.kt4 .ic{position:absolute;right:24px;top:24px;width:50px;height:50px;border:2px solid var(--ink);display:flex;align-items:center;justify-content:center}
+.kt4 .ic svg{width:24px;height:24px;stroke:var(--ink);fill:none;stroke-width:1.8}
+.mapbox{height:360px;background:#ddd}
+.mapnote{background:var(--ink);color:#8a8a8a;font-size:14px;padding:14px 28px}
+@media(min-width:900px){.kt4{grid-template-columns:repeat(4,1fr)}.kt4>div{min-height:340px;padding:60px 32px 50px}.mapbox{height:440px}}
 </style>
 </head>
 <body>
@@ -424,19 +439,15 @@ section{padding:110px 0}
  </div>
 </section>
 
-<section id="kontakt">
- <div class="wrap">
-  <p class="eyebrow rev">Kontakt</p>
-  <h2 class="rev">Dođite <b>na kavu</b></h2>
-  <div class="contact rev">
-   <dl>
-    <div><dt>Adresa</dt><dd>Ulica primjera 1, Zagreb</dd></div>
-    <div><dt>Telefon</dt><dd><a href="tel:+385000000000">00 000 0000</a></dd></div>
-    <div><dt>Radno vrijeme</dt><dd><div class="hours"><span>Pon do pet</span><span>8:00 do 20:00</span><span>Subota</span><span>8:00 do 14:00</span><span>Nedjelja</span><span>Zatvoreno</span></div></dd></div>
-   </dl>
-   <div class="map">Ovdje dolazi karta s točnom lokacijom salona.<br>Adresa i telefon su primjer.</div>
-  </div>
+<section class="kt" id="kontakt" aria-label="Kontakt">
+ <div class="kt4">
+  <div class="k0 rev"><a class="logo" href="#top" style="font-size:26px">FABULOUS<small style="font-size:10px">HAIR STUDIO</small></a><p>Dođite na kavu, a odite s frizurom koja vam odgovara.</p></div>
+  <div class="k1 rev"><span class="ic"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11a7 7 0 0114 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span><h3><small>Naša</small> Adresa</h3><p>Ulica primjera 1, 10000 Zagreb</p></div>
+  <div class="k2 rev"><span class="ic"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A15 15 0 013 6a2 2 0 012-2z"/></svg></span><h3><small>Naš</small> Telefon</h3><p><a href="tel:+385000000000" style="color:inherit;text-decoration:none">+385 00 000 0000</a></p></div>
+  <div class="k3 rev"><span class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><h3><small>Radno</small> Vrijeme</h3><p>Pon do pet: 08:00 do 20:00<br>Subota: 08:00 do 14:00<br>Nedjelja: zatvoreno</p></div>
  </div>
+ <div class="mapbox"><iframe title="Karta, primjer lokacije" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=15.94%2C45.795%2C16.02%2C45.83&amp;layer=mapnik" style="border:0;width:100%;height:100%;filter:grayscale(1) contrast(1.05)"></iframe></div>
+ <p class="mapnote">Karta i adresa su primjer. Na stranici salona ovdje je točna lokacija.</p>
 </section>
 </main>
 <footer>
