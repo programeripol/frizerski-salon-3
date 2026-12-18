@@ -266,6 +266,7 @@ section{padding:110px 0}
 .mapbox{height:360px;background:#ddd}
 .mapnote{background:var(--ink);color:#8a8a8a;font-size:14px;padding:14px 28px}
 @media(min-width:900px){.kt4{grid-template-columns:repeat(4,1fr)}.kt4>div{min-height:340px;padding:60px 32px 50px}.mapbox{height:440px}}
+#hdr .nav,#hdr .hr{transition:opacity .3s}#hdr:not(.solid) .nav,#hdr:not(.solid) .hr{opacity:0;pointer-events:none}.hero2 .btns{display:none!important}body:not(.sc) .kz-wa{opacity:0;pointer-events:none}.kz-wa{transition:opacity .3s}
 </style>
 </head>
 <body>
@@ -484,6 +485,7 @@ d.getElementById('bkf').addEventListener('submit',function(e){
  window.open('https://wa.me/385000000000?text='+encodeURIComponent(txt),'_blank','noopener');
 });
 })();
+addEventListener("scroll",function(){document.body.classList.toggle("sc",scrollY>80)},{passive:true});
 </script>
 <script>
 (function(){var els=document.querySelectorAll('.stats b[data-n]');if(!els.length)return;
